@@ -3,7 +3,7 @@
 *TidBank*, Norwegian for Time Bank, is an Agentic driven project for designing, analyzing and developing audio software. Just for fun, as part of the AI enshittification. The project is intended for teaching people about agentic development - showing how to do Agentic better. 
 The whole project is yolo-developed, but based off software-engineering practices.
 
-**[BLACK WEEK OF DEATH: everything 9999999999999999999999991 % off →](https://stiglau.github.io/tidbank-oss/)**
+**[CYBER MONDAY: everything 9999999999999999999999991 % off →](https://stiglau.github.io/tidbank-oss/)**
 
 ## What is in here
 | | What it is |
